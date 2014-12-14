@@ -70,12 +70,24 @@ This is based on the FR7x set file format. The FR8x SC block is substantially lo
 | 7 | 1 | EDITED | 0-1 ?
 | 15 | 1 | DUMMY | 
 
-### OR Block
+### O_R Block
 
 FR-8x has the same size and structure as the FR-7x?
 
 | Item part length (bits) | Item part count | Field Name | Notes |
 | --- | --- | --- | --- |
-| | 12 | CUSTOM_NAME |
-
+| 7 | 12 | CUSTOM_NAME |
+| 7 | 1 | PATCH_CC00 |
+| 7 | 1 | PATCH_CC32 | 
+| 7 | 1 | PATCH_PC | 
+| 7 | 1 | PATCH_1_CC00 | 
+| 7 | 1 | PATCH_1_CC32 | 
+| 7 | 1 | PATCH_1_PC |
+| 7 | 1 | PATCH_1_VOLUME | 
+| 7 | 1 | PATCH_1_OCTAVE | 
+| 7 | 1 | DYNAMIC_MODE | 
+| 7 | 1 | REG_EDITED | 
+| 7 | 1 | VTW_PRESET_REF | 
+| 7 | 1 | VTW_PRESET_EDITED |
+| 7 | 8 | DUMMY |
 
