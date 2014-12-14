@@ -1,6 +1,12 @@
 ## FR8x set file format
 
-File 
+The file opens with 4 bytes with unknown significance.
+
+It is followed by the XML preamble: a block of XML with document element "roland_fr_set", an inner element SET giving the size (in bytes) of the data block - see below, followed by an index into the data block.
+
+The index consists of a series of XML element where the element type gives the type of data chunk, and three attributes are included: offset (gives the byte offset of the chunk ''from the start of the data block'' (not from the start of the file)), number (gives the number of records) and size (gives the size of ''each record'').
+
+Contents of data blocks are described below. Data blocks are packed bitwise. Numbers are stored and packed MSB-first. Because of the 7-bit packing, most of the ASCII values can't be read with a hex editor.
 
 ### SC (Set Common) block
 
