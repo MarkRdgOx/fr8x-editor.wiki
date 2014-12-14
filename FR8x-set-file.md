@@ -5,4 +5,5 @@ File
 
 
 | Bit offset | Item part length (bits) | Item part count | Description |
+| --- | --- | --- | --- |
 | 0 | 4 | 4 | Creator |
