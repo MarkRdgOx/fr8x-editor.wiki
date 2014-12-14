@@ -70,4 +70,12 @@ This is based on the FR7x set file format. The FR8x SC block is substantially lo
 | 7 | 1 | EDITED | 0-1 ?
 | 15 | 1 | DUMMY | 
 
+### OR Block
+
+FR-8x has the same size and structure as the FR-7x?
+
+| Item part length (bits) | Item part count | Field Name | Notes |
+| --- | --- | --- | --- |
+| | 12 | CUSTOM_NAME |
+
 
