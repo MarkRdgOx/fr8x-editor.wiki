@@ -15,35 +15,35 @@ This is based on the FR7x set file format. The FR8x SC block is substantially lo
 | 7 | 8 | NAME | 8 ASCII-coded chars |
 | 7 | 1 | REV_CHARACTER | |
 | 7 | 1 | REV_PRELPF | |
-| | | REV_TIME |
-| | | REV_DELAY |
-| | | REV_PREDELAY |
-| | | REV_LEVEL |
-| | | REV_SELECTED |
-| | | CHO_PRELPF |
-| | | CHO_FEEDBACK |
-| | | CHO_DELAY |
-| | | CHO_RATE |
-| | | CHO_DEPTH |
-| | | CHO_SENDREV |
-| | | CHO_SENDDELAY |
-| | | CHO_LEVEL |
-| | | CHO_SELECTED |
-| | | DLY_PRELPF |
-| | | DLY_TIMECENTER |
-| | | DLY_TIMERATIOLEFT |
-| | | DLY_TIMERATIORIGHT |
-| | | DLY_LEVELCENTER |
-| | | DLY_LEVELLEFT |
-| | | DLY_LEVELRIGHT |
-| | | DLY_FEEDBACK |
-| | | DLY_SENDREVERB |
-| | | DLY_LEVEL |
-| | | DLY_SELECTED |
-| | | MSTRBAR_RCL_REG |
-| | | IDX_ICON |
-| | | BASSOON | 
-| | | EDITED |
-| | | DUMMY | 
+| 7 | 1 | REV_TIME |
+| 7 | 1 | REV_DELAY |
+| 7 | 1 | REV_PREDELAY |
+| 7 | 1 | REV_LEVEL |
+| 7 | 1 | REV_SELECTED |
+| 7 | 1 | CHO_PRELPF |
+| 7 | 1 | CHO_FEEDBACK |
+| 7 | 1 | CHO_DELAY |
+| 7 | 1 | CHO_RATE |
+| 7 | 1 | CHO_DEPTH |
+| 7 | 1 | CHO_SENDREV |
+| 7 | 1 | CHO_SENDDELAY |
+| 7 | 1 | CHO_LEVEL |
+| 7 | 1 | CHO_SELECTED |
+| 7 | 1 | DLY_PRELPF |
+| 7 | 1 | DLY_TIMECENTER |
+| 7 | 1 | DLY_TIMERATIOLEFT |
+| 7 | 1 | DLY_TIMERATIORIGHT |
+| 7 | 1 | DLY_LEVELCENTER |
+| 7 | 1 | DLY_LEVELLEFT |
+| 7 | 1 | DLY_LEVELRIGHT |
+| 7 | 1 | DLY_FEEDBACK |
+| 7 | 1 | DLY_SENDREVERB |
+| 7 | 1 | DLY_LEVEL |
+| 7 | 1 | DLY_SELECTED |
+| 7 | 1 | MSTRBAR_RCL_REG |
+| 7 | 1 | IDX_ICON |
+| 7 | 1 | BASSOON | 0-1 ?
+| 7 | 1 | EDITED | 0-1 ?
+| 15 | 1 | DUMMY | 
 
 
