@@ -91,3 +91,62 @@ FR-8x has the same size and structure as the FR-7x?
 | 7 | 1 | VTW_PRESET_EDITED |
 | 7 | 8 | DUMMY |
 
+### OB_R, OBC_R, OFB_R blocks
+
+Seem to have the same structure.
+
+| Item part length (bits) | Item part count | Field Name | Notes |
+| --- | --- | --- | --- |
+| 7 | 12 | CUSTOM_NAME |
+| 7 | 1 | PATCH_CC00 | 
+| 7 | 1 | PATCH_CC32 | 
+| 7 | 1 | PATCH_PC | 
+| 7 | 1 | DYNAMIC_MODE | 
+| 7 | 1 | REG_EDITED | 
+| 7 | 1 | VTW_PRESET_REF | 
+| 7 | 1 | VTW_PRESET_EDITED |
+| 7 | 8 | DUMMY |
+
+### TR block
+
+| Item part length (bits) | Item part count | Field Name | Notes |
+| --- | --- | --- | --- |
+| | 8 | REGISTER_NAME |
+| | 10 | VOICEx_TIMBRE_CC00 |
+| | 10 | VOICEx_TIMBRE_CC32 |
+| | 10 | VOICEx_TIMBRE_PC |
+| | 10 | VOICEx_ON_OFF |
+| | 10 | VOICEx_CASSOTTO |
+| | 10 | VOICEx_VOLUME |
+| | 1 | ORCHESTRAL_MODE |
+| | 1 | ORCHESTRAL_TONE_NUM |
+| | 1 | MUSETTE_DETUNE |
+| | 1 | REVERB_SEND |
+| | 1 | CHORUS_SEND |
+| | 1 | DELAY_SEND | 
+| | 1 | BELLOW_PITCH_DETUNE | 
+| | 1 | OCTAVE | 
+| | 1 | VALVE_NOISE_ON_OFF |
+| | 1 | VALVE_NOISE_VOLUME |
+| | 1 | VALVE_NOISE_CC00 |
+| | 1 | VALVE_NOISE_CC32 |
+| | 1 | VALVE_NOISE_PC |
+| | 1 | LNK_BASS_R |
+| | 1 | LNK_ORCH_BASS_R |
+| | 1 | LNK_ORCH_CHORD_FB_R | 
+| | 1 | AFTERTOUCH_PITCH_DOWN |
+| | 1 | NOTE_TX_FILTER |
+| | 1 | NOTE_ON_VELOCITY |
+| | 1 | MIDI_OCTAVE |
+| 4+8 | 2 | MIDI_CC0 |
+| 4+8 | 2 | MIDI_CC32 |
+| 4+8 | 2 | MIDI_PC |
+| 4+8 | 2 | MIDI_AFTERT |
+| 4+8 | 2 | MIDI_VOLUME |
+| 4+8 | 2 | MIDI_PANPOT | 
+| 4+8 | 2 | MIDI_REVERB | 
+| 4+8 | 2 | MIDI_CHORUS |
+| 7| 1 | MIDI_BELLOW |
+| | 1 | EDITED |
+| | 1 | DUMMY1 |
+
