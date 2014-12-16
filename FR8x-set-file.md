@@ -15,7 +15,7 @@ The blocks present in the file are:
 * OB_R - same properties as fr-7x - 7 records, probably bass registers
 * OBC_R - same properties at FR-7x - 8 records, probably bass registers
 * OFB_R - same properties as FR-7x - 8 records
-* TR - same properties as FR-7x - 16 records, probably registers
+* TR - same properties as FR-7x - 16 records which seem to correspond to registers, but there are only 14 registers. In file under test the extra two records are duplicates of the ACCORD and PICCOLO registers. 
 * BR - same properties as FR-7x
 * BCR - same properties as FR-7x
 * ORR - same properties as FR-7x, 26 records, probably registers (2 per key)
@@ -112,12 +112,12 @@ Seem to have the same structure.
 | Item part length (bits) | Item part count | Field Name | Notes |
 | --- | --- | --- | --- |
 | | 8 | REGISTER_NAME |
-| | 10 | VOICEx_TIMBRE_CC00 |
+| | 10 | VOICEx_TIMBRE_CC00 | MIDI three part program value for reed sounds.
 | | 10 | VOICEx_TIMBRE_CC32 |
 | | 10 | VOICEx_TIMBRE_PC |
-| | 10 | VOICEx_ON_OFF |
+| | 10 | VOICEx_ON_OFF | 10 values corresponding to reed feet - 1 if the reed is enabled or 0 if it is not. Not clear why there are 10 values when there are only 8 reed feet supported.
 | | 10 | VOICEx_CASSOTTO |
-| | 10 | VOICEx_VOLUME |
+| | 10 | VOICEx_VOLUME | Volume, excess 64 format
 | | 1 | ORCHESTRAL_MODE |
 | | 1 | ORCHESTRAL_TONE_NUM |
 | | 1 | MUSETTE_DETUNE |
