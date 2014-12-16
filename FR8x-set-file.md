@@ -154,13 +154,13 @@ Seem to have the same structure.
 
 All CC32-CC00-PC value are MIDI instrument settings, these should be from a common set?
 
-CC32 | CC00 | PC | Desc
-- | - | - | -
-0 | 0 | 14 | Concerto Bassoon
-1 | 0 | 14 | Concerto Clarinet
-2 | 0 | 14 | Concerto Left Musette
-3 | 0 | 14 | Concerto Right Musette
-4 | 0 | 14 | Concerto Piccolo
-127 | 127 | 14 | Unknown voice used in unassigned reed feet
-18 | 0 | 0 | Unknown voice used in unassigned reed feet
+| CC32 | CC00 | PC | Desc |
+| - | - | - | - |
+| 0 | 0 | 14 | Concerto Bassoon |
+| 1 | 0 | 14 | Concerto Clarinet |
+| 2 | 0 | 14 | Concerto Left Musette |
+| 3 | 0 | 14 | Concerto Right Musette |
+| 4 | 0 | 14 | Concerto Piccolo |
+| 127 | 127 | 14 | Unknown voice used in unassigned reed feet |
+| 18 | 0 | 0 | Unknown voice used in unassigned reed feet |
 
