@@ -154,8 +154,8 @@ Seem to have the same structure.
 
 All CC32-CC00-PC value are MIDI instrument settings, these should be from a common set?
 
-| CC32 | CC00 | PC | Desc |
-| ---- | ---- | -- | ---- |
+| CC32 Value | CC00 Value | PC Value | Desc |
+| ---- | ---- | ---- | ---- |
 | 0 | 0 | 14 | Concerto Bassoon |
 | 1 | 0 | 14 | Concerto Clarinet |
 | 2 | 0 | 14 | Concerto Left Musette |
