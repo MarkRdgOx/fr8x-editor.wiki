@@ -163,6 +163,8 @@ All CC32-CC00-PC value are MIDI instrument settings, these should be from a comm
 | 0 | 0 | 81 | O_R Scat Voice |
 | 0 | 0 | 88 | O_R Electric Piano |
 | 0 | 0 | 93 | O_R String |
+| 0 | 0 | 100 | O_BR Picked Bass |
+| 0 | 0 | 103 | O_BR Contrabass |
 | 0 | 0 | 106 | O_R Pizzicato Violin |
 | 0 | 0 | 107 | O_R Pan Flute |
 | 0 | 0 | 108 | O_R Zampogna? |
@@ -178,6 +180,10 @@ All CC32-CC00-PC value are MIDI instrument settings, these should be from a comm
 | 0 | 0 | 124 | O_R Oboe |
 | 0 | 0 | 125 | O_R Clarinet |
 | 0 | 0 | 126 | O_R Flute |
+| 0 | 1 | 17 | O_BR Fingered |
+| 0 | 1 | 18 | O_BR PolkaBass |
+| 0 | 1 | 44 | O_BR FolkTuba1 |
+| 0 | 1 | 90 | O_BR AcBass 88 |
 | 1 | 0 | 14 | Concerto Clarinet |
 | 2 | 0 | 14 | Concerto Left Musette |
 | 3 | 0 | 14 | Concerto Right Musette |
@@ -185,5 +191,6 @@ All CC32-CC00-PC value are MIDI instrument settings, these should be from a comm
 | 18 | 0 | 0 | Unknown voice used in unassigned reed feet |
 | 18 | 0 | 14 | Concerto Valve Noise |
 | 110 | 0 | 0 | Organ (used for multiple O_Rs, varying value in dummy?) |
+| 110 | 2 | 0 | OB_R Fretless |
 | 127 | 127 | 14 | Unknown voice used in unassigned reed feet |
 
