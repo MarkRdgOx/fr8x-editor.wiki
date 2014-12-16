@@ -158,11 +158,19 @@ All CC32-CC00-PC value are MIDI instrument settings, these should be from a comm
 | ---- | ---- | ---- | ---- |
 | 0 | 0 | 14 | Concerto Bassoon |
 | 0 | 0 | 68 | O_R Mute Harmonica |
+| 0 | 0 | 71 | O_R Nylon/Steel Guitar |
+| 0 | 0 | 77 | O_R Vibrophone |
+| 0 | 0 | 81 | O_R Scat Voice |
+| 0 | 0 | 88 | O_R Electric Piano |
+| 0 | 0 | 93 | O_R String |
 | 0 | 0 | 106 | O_R Pizzicato Violin |
 | 0 | 0 | 107 | O_R Pan Flute |
 | 0 | 0 | 108 | O_R Zampogna? |
 | 0 | 0 | 109 | O_R Highland |
+| 0 | 0 | 114 | O_R AC Piano |
 | 0 | 0 | 115 | O_R Harmonica |
+| 0 | 0 | 116 | O_R Acoustic Guitar |
+| 0 | 0 | 117 | O_R Mandolin |
 | 0 | 0 | 118 | O_R Violin |
 | 0 | 0 | 120 | O_R Trumpet |
 | 0 | 0 | 122 | O_R Alto Sax |
