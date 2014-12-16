@@ -24,7 +24,7 @@ The blocks present in the file are:
 * OFBR - 8 records, size is 118 on FR-8x but 24 on FR-7x
 * ORCH1 - 28 records, new for FR-8x
 * ORCH2 - 28 records, new for FR-8x
-* SC2 - new for FR-8x
+* SC2 - new for FR-8x, does not always appear (maybe only on sets exported from 2.00 firmware??)
 
 ### SC (Set Common) block
 
