@@ -115,7 +115,7 @@ Seem to have the same structure.
 | | 10 | VOICEx_TIMBRE_CC00 | MIDI three part program value for reed sounds.
 | | 10 | VOICEx_TIMBRE_CC32 |
 | | 10 | VOICEx_TIMBRE_PC |
-| | 10 | VOICEx_ON_OFF | 10 values corresponding to reed feet - 1 if the reed is enabled or 0 if it is not. Not clear why there are 10 values when there are only 8 reed feet supported.
+| | 10 | VOICEx_ON_OFF | 10 values corresponding to reed feet - 1 if the reed is enabled or 0 if it is not. Not clear why there are 10 values when there are only 8 reed feet supported. Order of voices seems to be: bassoon, clarinet, left musette, right musette, piccolo, extra1, extra2, unknowns.
 | | 10 | VOICEx_CASSOTTO |
 | | 10 | VOICEx_VOLUME | Volume, excess 64 format
 | | 1 | ORCHESTRAL_MODE |
@@ -149,4 +149,18 @@ Seem to have the same structure.
 | 7| 1 | MIDI_BELLOW |
 | | 1 | EDITED |
 | | 1 | DUMMY1 |
+
+## MIDI instrument values
+
+All CC32-CC00-PC value are MIDI instrument settings, these should be from a common set?
+
+CC32 | CC00 | PC | Desc
+= | = | = | =
+0 | 0 | 14 | Concerto Bassoon
+1 | 0 | 14 | Concerto Clarinet
+2 | 0 | 14 | Concerto Left Musette
+3 | 0 | 14 | Concerto Right Musette
+4 | 0 | 14 | Concerto Piccolo
+127 | 127 | 14 | Unknown voice used in unassigned reed feet
+18 | 0 | 0 | Unknown voice used in unassigned reed feet
 
