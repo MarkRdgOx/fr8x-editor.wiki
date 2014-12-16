@@ -157,10 +157,25 @@ All CC32-CC00-PC value are MIDI instrument settings, these should be from a comm
 | CC32 Value | CC00 Value | PC Value | Desc |
 | ---- | ---- | ---- | ---- |
 | 0 | 0 | 14 | Concerto Bassoon |
+| 0 | 0 | 68 | O_R Mute Harmonica |
+| 0 | 0 | 106 | O_R Pizzicato Violin |
+| 0 | 0 | 107 | O_R Pan Flute |
+| 0 | 0 | 108 | O_R Zampogna? |
+| 0 | 0 | 109 | O_R Highland |
+| 0 | 0 | 115 | O_R Harmonica |
+| 0 | 0 | 118 | O_R Violin |
+| 0 | 0 | 120 | O_R Trumpet |
+| 0 | 0 | 122 | O_R Alto Sax |
+| 0 | 0 | 123 | O_R Tenor Sax |
+| 0 | 0 | 124 | O_R Oboe |
+| 0 | 0 | 125 | O_R Clarinet |
+| 0 | 0 | 126 | O_R Flute |
 | 1 | 0 | 14 | Concerto Clarinet |
 | 2 | 0 | 14 | Concerto Left Musette |
 | 3 | 0 | 14 | Concerto Right Musette |
 | 4 | 0 | 14 | Concerto Piccolo |
-| 127 | 127 | 14 | Unknown voice used in unassigned reed feet |
 | 18 | 0 | 0 | Unknown voice used in unassigned reed feet |
+| 18 | 0 | 14 | Concerto Valve Noise |
+| 110 | 0 | 0 | Organ (used for multiple O_Rs, varying value in dummy?) |
+| 127 | 127 | 14 | Unknown voice used in unassigned reed feet |
 
