@@ -13,8 +13,8 @@ The blocks present in the file are:
 * SC (set common) - also appears in FR-7x files but the FR-8x version is 78 bytes longer
 * O_R - same properties as FR-7x - 26 records, probably registers (2 per key)
 * OB_R - same properties as fr-7x - 7 records, probably bass registers
-* OBC_R - same properties at FR-7x - 8 records, probably bass registers
-* OFB_R - same properties as FR-7x - 8 records
+* OBC_R - same properties at FR-7x - 8 records, probably orchestra bass registers
+* OFB_R - same properties as FR-7x - 8 records, probably free bass registers
 * TR - same properties as FR-7x - 16 records which seem to correspond to registers, but there are only 14 registers. In file under test the extra two records are duplicates of the ACCORD and PICCOLO registers. 
 * BR - same properties as FR-7x
 * BCR - same properties as FR-7x
