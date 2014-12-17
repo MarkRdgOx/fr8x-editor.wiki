@@ -1,4 +1,4 @@
-## FR8x set file format
+## FR8x set file format (.ST8)
 
 The file opens with 4 bytes with unknown significance.
 
