@@ -93,7 +93,7 @@ FR-8x has the same size and structure as the FR-7x?
 
 ### OB_R, OBC_R, OFB_R blocks
 
-Seem to have the same structure.
+Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass registers.
 
 | Item part length (bits) | Item part count | Field Name | Notes |
 | --- | --- | --- | --- |
