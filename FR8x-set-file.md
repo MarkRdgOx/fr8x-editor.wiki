@@ -111,33 +111,33 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 
 | Item part length (bits) | Item part count | Field Name | Notes |
 | --- | --- | --- | --- |
-| | 8 | REGISTER_NAME |
-| | 10 | VOICEx_TIMBRE_CC00 | MIDI three part program value for reed sounds.
-| | 10 | VOICEx_TIMBRE_CC32 |
-| | 10 | VOICEx_TIMBRE_PC |
-| | 10 | VOICEx_ON_OFF | 10 values corresponding to reed feet - 1 if the reed is enabled or 0 if it is not. Not clear why there are 10 values when there are only 8 reed feet supported. Order of voices seems to be: bassoon, clarinet, left musette, right musette, piccolo, extra1, extra2, unknowns.
-| | 10 | VOICEx_CASSOTTO |
-| | 10 | VOICEx_VOLUME | Volume, excess 64 format
-| | 1 | ORCHESTRAL_MODE |
-| | 1 | ORCHESTRAL_TONE_NUM |
-| | 1 | MUSETTE_DETUNE |
-| | 1 | REVERB_SEND |
-| | 1 | CHORUS_SEND |
-| | 1 | DELAY_SEND | 
-| | 1 | BELLOW_PITCH_DETUNE | 
-| | 1 | OCTAVE | 
-| | 1 | VALVE_NOISE_ON_OFF |
-| | 1 | VALVE_NOISE_VOLUME |
-| | 1 | VALVE_NOISE_CC00 |
-| | 1 | VALVE_NOISE_CC32 |
-| | 1 | VALVE_NOISE_PC |
-| | 1 | LNK_BASS_R |
-| | 1 | LNK_ORCH_BASS_R |
-| | 1 | LNK_ORCH_CHORD_FB_R | 
-| | 1 | AFTERTOUCH_PITCH_DOWN |
-| | 1 | NOTE_TX_FILTER |
-| | 1 | NOTE_ON_VELOCITY |
-| | 1 | MIDI_OCTAVE |
+| 7 | 8 | REGISTER_NAME |
+| 7| 10 | VOICEx_TIMBRE_CC00 | MIDI three part program value for reed sounds.
+| 7| 10 | VOICEx_TIMBRE_CC32 |
+| 7| 10 | VOICEx_TIMBRE_PC |
+| 7| 10 | VOICEx_ON_OFF | 10 values corresponding to reed feet - 1 if the reed is enabled or 0 if it is not. Not clear why there are 10 values when there are only 8 reed feet supported. Order of voices seems to be: bassoon, clarinet, left musette, right musette, piccolo, extra1, extra2, unknowns.
+| 7| 10 | VOICEx_CASSOTTO |
+| 7| 10 | VOICEx_VOLUME | Volume, excess 64 format
+| 7| 1 | ORCHESTRAL_MODE |
+| 7| 1 | ORCHESTRAL_TONE_NUM |
+| 7| 1 | MUSETTE_DETUNE |
+| 7| 1 | REVERB_SEND |
+| 7| 1 | CHORUS_SEND |
+| 7| 1 | DELAY_SEND | 
+| 7| 1 | BELLOW_PITCH_DETUNE | 
+| 7| 1 | OCTAVE | 
+| 7| 1 | VALVE_NOISE_ON_OFF |
+| 7| 1 | VALVE_NOISE_VOLUME |
+| 7| 1 | VALVE_NOISE_CC00 |
+| 7| 1 | VALVE_NOISE_CC32 |
+| 7| 1 | VALVE_NOISE_PC |
+| 7| 1 | LNK_BASS_R |
+| 7| 1 | LNK_ORCH_BASS_R |
+| 7| 1 | LNK_ORCH_CHORD_FB_R | 
+| 7| 1 | AFTERTOUCH_PITCH_DOWN |
+| 7| 1 | NOTE_TX_FILTER |
+| 7| 1 | NOTE_ON_VELOCITY |
+| 7| 1 | MIDI_OCTAVE |
 | 4+8 | 2 | MIDI_CC0 |
 | 4+8 | 2 | MIDI_CC32 |
 | 4+8 | 2 | MIDI_PC |
@@ -147,8 +147,40 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 | 4+8 | 2 | MIDI_REVERB | 
 | 4+8 | 2 | MIDI_CHORUS |
 | 7| 1 | MIDI_BELLOW |
-| | 1 | EDITED |
-| | 1 | DUMMY1 |
+| 7| 1 | EDITED |
+| 7| 1 | DUMMY1 |
+| ?| 8 | Gap in parameter numbering |
+
+
+### BR block
+
+| Item part length (bits) | Item part count | Field Name | Notes |
+| --- | --- | --- | --- |
+|7 | 13 | REGISTER_NAME |
+|7 | 10 | VOICEx_TIMBRE_CC00 | MIDI three part program value for reed sounds.
+|7 | 10 | VOICEx_TIMBRE_CC32 |
+|7 | 10 | VOICEx_TIMBRE_PC |
+|7 | 10 | VOICEx_ON_OFF | 10 values corresponding to reed feet - 1 if the reed is enabled or 0 if it is not. Not clear why there are 10 values when there are only 8 reed feet supported. Order of voices seems to be: bassoon, clarinet, left musette, right musette, piccolo, extra1, extra2, unknowns.
+|7 | 10 | VOICEx_VOLUME | Volume, excess 64 format
+| |1| KEYRANGE_16 | 0-3 
+| |1| KEYRANGE_8 | 0-3
+| |1| ACTIVE_BASS_STATE | 0-1
+| |1| NOTE_TX_FILTER | 0-1
+| |1| NOTE_ON_VELOCITY |
+| |1| MIDI_OCTAVE | Excess 4
+|4+8 |3| DRUMKIT_NOTE_NUMB |
+|4+8 |3| DRUMKIT_NOTE_VOL |
+|4+8 |1| MIDI_CC0 |
+|4+8 |1| MIDI_CC32 |
+|4+8 |1| MIDI_PC |
+|4+8 |1| MIDI_VOLUME |
+|4+8 |1| MIDI_PANPOT |
+|4+8 |1| MIDI_REVERB |
+|4+8 |1| MIDI_CHORUS |
+|4+8 |1| MIDI_BELLOW |
+|1 |1| EDITED |
+|1/5/7? |9| DUMMY |
+
 
 ## MIDI instrument values
 
