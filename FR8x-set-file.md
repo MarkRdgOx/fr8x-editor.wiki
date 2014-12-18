@@ -188,7 +188,14 @@ All CC32-CC00-PC value are MIDI instrument settings, these should be from a comm
 
 | CC32 Value | CC00 Value | PC Value | Desc |
 | ---- | ---- | ---- | ---- |
+| 0 | 0 | 0 | Jazz Bassoon |
+| 0 | 0 | 2 | I-Folk Bassoon |
+| 0 | 0 | 4 | D-Folk Bassoon |
 | 0 | 0 | 14 | Concerto Bassoon |
+| 0 | 0 | 16 | Classic Bassoon |
+| 0 | 0 | 17 | F-Jazz Bassoon |
+| 0 | 0 | 18 | Bayan Bassoon |
+| 0 | 0 | 19 | I-Scala Bassoon |
 | 0 | 0 | 68 | O_R Mute Harmonica |
 | 0 | 0 | 71 | O_R Nylon/Steel Guitar |
 | 0 | 0 | 77 | O_R Vibrophone |
@@ -216,13 +223,63 @@ All CC32-CC00-PC value are MIDI instrument settings, these should be from a comm
 | 0 | 1 | 18 | O_BR PolkaBass |
 | 0 | 1 | 44 | O_BR FolkTuba1 |
 | 0 | 1 | 90 | O_BR AcBass 88 |
+| 1 | 0 | 0 | Jazz Clarinet |
+| 1 | 0 | 2 | I-Folk Clarinet |
+| 1 | 0 | 4 | D-Folk Clarinet |
 | 1 | 0 | 14 | Concerto Clarinet |
+| 1 | 0 | 16 | Classic Clarinet |
+| 1 | 0 | 17 | F-Jazz Clarinet |
+| 1 | 0 | 18 | Bayan Clarinet |
+| 1 | 0 | 19 | I-Scala Clarinet |
+| 2 | 0 | 0 | Jazz Left Musette |
+| 2 | 0 | 2 | I-Folk Left Musette |
+| 2 | 0 | 4 | D-Folk Left Musette |
 | 2 | 0 | 14 | Concerto Left Musette |
+| 2 | 0 | 16 | Classic Left Musette |
+| 2 | 0 | 17 | F-Jazz Left Musette |
+| 2 | 0 | 18 | Bayan Left Musette |
+| 2 | 0 | 19 | I-Scala Left Musette |
+| 3| 0| 0 | Jazz Right Musette |
+| 3| 0| 2 | I-Folk Right Musette |
+| 3|0 | 4 | D-Folk Right Musette |
 | 3 | 0 | 14 | Concerto Right Musette |
+| 3 | 0 | 16 | Classic Right Musette |
+| 3 | 0 | 17 | F-Jazz Right Musette |
+| 3 | 0 | 18 | Bayan Right Musette |
+| 3 | 0 | 19 | I-Scala Right Musette |
+| 4 | 0 | 0 | Jazz Piccolo |
+| 4 | 0 | 2 | I-Folk Piccolo |
+|4 | 0 | 4 | D-Folk Piccolo |
 | 4 | 0 | 14 | Concerto Piccolo |
-| 18 | 0 | 0 | Unknown voice used in unassigned reed feet |
-| 18 | 0 | 14 | Concerto Valve Noise |
+| 4 | 0 | 16 | Classic Piccolo |
+| 4 | 0 | 17 | F-Jazz Piccolo |
+| 4 | 0 | 18 | Bayan Piccolo |
+| 4 | 0 | 19 | I-Scala Piccolo |
+| 5 | 0 | 17 | F-Jazz Extra1 |
+| 6 | 0 | 17 | F-Jazz Extra2 |
+| 18 | 0 | 0 | Jazz Valve Noise |
+| 18 | 0 | 4 | D-Folk Valve Noise |
+| 18 | 0 | 14 | F-Jazz, Concerto, I-Scala Valve Noise |
+| 18 | 0 | 16 | Classic Valve Noise |
+| 80 | 1 | 33 | Dallape Centenary Bassoon |
+| 80 | 1 | 34 | Dallape Centenary Clarinet |
+| 80 | 1 | 35 | Dallape Centenary Left Musette |
+| 80 | 1 | 36 | Dallape Centenary Right Musette | 
+| 80 | 1 | 37 | Dallape Centenary Piccolo |
+| 80 | 1 | 65 | Dallape Liturgi2 Bassoon |
+| 80 | 1 | 66 | Dallape Liturgi2 Clarinet |
+| 80 | 1 | 67 | Dallape Liturgi2 Left Musette |
+| 80 | 1 | 68 | Dallape Liturgi2 Right Musette |
+| 80 | 1 | 69 | Dallape Liturgi2 Piccolo |
+| 80 | 1 | 97 | Dallape Liturgi2 BASS32 Bassoon |
+| 80 | 1 | 115 | Dallape Valve Noise |
+| 80 | 2 | 65 | Dallape Organtone Bassoon | 
+| 80 | 2 | 66 | Dallape Organtone Clarinet | 
+| 80 | 2 | 67 | Dallape Organtone Left Musette |
+| 80 | 2 | 68 | Dallape Organtone Right Musette | 
+| 80 | 2 | 69 | Dallape Organtone Piccolo |
 | 110 | 0 | 0 | Organ (used for multiple O_Rs, varying value in dummy?) |
 | 110 | 2 | 0 | OB_R Fretless |
 | 127 | 127 | 14 | Unknown voice used in unassigned reed feet |
+| 127 | 127 | 127 | Unknown voice used in usassigned reed feet |
 
