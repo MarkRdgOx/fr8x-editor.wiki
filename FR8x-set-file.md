@@ -1,6 +1,8 @@
 ## FR8x set file format (.ST8)
 
-The file opens with 4 bytes with unknown significance.
+The first three bytes of the file must be EF BB BF. 
+
+This is followed by 4 bytes with unknown significance. On most files this is 00 00 03 28.
 
 It is followed by the XML preamble: a block of XML with document element "roland_fr_set", an inner element SET giving the size (in bytes) of the data block - see below, followed by an index into the data block.
 
@@ -25,6 +27,8 @@ The blocks present in the file are:
 * ORCH1 - 28 records, new for FR-8x
 * ORCH2 - 28 records, new for FR-8x
 * SC2 - new for FR-8x, does not always appear (maybe only on sets exported from 2.00 firmware??)
+
+Since the size of the data blocks cannot vary, the preamble should always be the same on all .ST8 files.
 
 ### SC (Set Common) block
 
@@ -157,7 +161,7 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 | --- | --- | --- | --- |
 |7 | 13 | REGISTER_NAME |
 |7 | 10 | VOICEx_TIMBRE_CC00 | MIDI three part program value for reed sounds.
-|7 | 10 | VOICEx_TIMBRE_CC32 |
+|7 | 10 | VOICEx_TIMBRE_CC32 | The accordion will allow non-reed sounds in these slots, but accordion sounds may not play properly at the same time as others.
 |7 | 10 | VOICEx_TIMBRE_PC |
 |7 | 10 | VOICEx_ON_OFF | 10 values corresponding to reed feet - 1 if the reed is enabled or 0 if it is not. Not clear why there are 10 values when there are only 8 reed feet supported. Order of voices seems to be: bassoon, clarinet, left musette, right musette, piccolo, extra1, extra2, unknowns.
 |7 | 10 | VOICEx_VOLUME | Volume, excess 64 format
