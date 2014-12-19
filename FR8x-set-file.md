@@ -148,8 +148,7 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 | 4+8 | 2 | MIDI_CHORUS |
 | 7| 1 | MIDI_BELLOW |
 | 7| 1 | EDITED |
-| 7| 1 | DUMMY1 |
-| ?| 8 | Gap in parameter numbering |
+| 244| 1 | UNKNOWN | This definitely contains some extra data on FR-8x.
 
 
 ### BR block
