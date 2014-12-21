@@ -28,7 +28,7 @@ The blocks present in the file are:
 * ORCH2 - 28 records, new for FR-8x
 * SC2 - new for FR-8x, does not always appear (maybe only on sets exported from 2.00 firmware??)
 
-Since the size of the data blocks cannot vary, the preamble should always be the same on all .ST8 files.
+Since the size of the data blocks cannot vary, the preamble should always be the same on all .ST8 files. This is now stored in fr8x-data/standard.preamble and just copied when a set file is saved.
 
 ### SC (Set Common) block
 
