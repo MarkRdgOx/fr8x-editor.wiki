@@ -72,7 +72,7 @@ This is based on the FR7x set file format. The FR8x SC block is substantially lo
 | 7 | 1 | IDX_ICON |
 | 7 | 1 | BASSOON | 0-1 ?
 | 7 | 1 | EDITED | 0-1 ?
-| 15 | 1 | DUMMY | 
+| 7 | 89 | UNKNOWN | 
 
 ### O_R Block
 
@@ -93,7 +93,8 @@ FR-8x has the same size and structure as the FR-7x?
 | 7 | 1 | REG_EDITED | 
 | 7 | 1 | VTW_PRESET_REF | 
 | 7 | 1 | VTW_PRESET_EDITED |
-| 7 | 8 | DUMMY |
+| 7 | 74 | UNKNOWN |
+| 2 | 1 | Padding? |
 
 ### OB_R, OBC_R, OFB_R blocks
 
@@ -109,7 +110,8 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 | 7 | 1 | REG_EDITED | 
 | 7 | 1 | VTW_PRESET_REF | 
 | 7 | 1 | VTW_PRESET_EDITED |
-| 7 | 8 | DUMMY |
+| 7 | 56/63 | Unknown (56 on OB_R, 63 on others) |
+| 2/3 | 1 | Padding? (2 on OB_R, 3 on others) |
 
 ### TR block
 
@@ -117,7 +119,7 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 | --- | --- | --- | --- |
 | 7 | 8 | REGISTER_NAME |
 | 7| 10 | VOICEx_TIMBRE_CC00 | MIDI three part program value for reed sounds.
-| 7| 10 | VOICEx_TIMBRE_CC32 |
+| 7| 10 | VOICEx_TIMBRE_CC32 | Non-reed sounds can be entered here. If entered, they will work, but if edited on the accordion they will revert to reed sounds.
 | 7| 10 | VOICEx_TIMBRE_PC |
 | 7| 10 | VOICEx_ON_OFF | 10 values corresponding to reed feet - 1 if the reed is enabled or 0 if it is not. Not clear why there are 10 values when there are only 8 reed feet supported. Order of voices seems to be: bassoon, clarinet, left musette, right musette, piccolo, extra1, extra2, unknowns.
 | 7| 10 | VOICEx_CASSOTTO |
@@ -152,7 +154,7 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 | 4+8 | 2 | MIDI_CHORUS |
 | 7| 1 | MIDI_BELLOW |
 | 7| 1 | EDITED |
-| 244| 1 | UNKNOWN | This definitely contains some extra data on FR-8x.
+| 7| 244 | UNKNOWN | This definitely contains some extra data on FR-8x (MFX data?).
 
 
 ### BR block
