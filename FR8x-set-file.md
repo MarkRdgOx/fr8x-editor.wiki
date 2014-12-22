@@ -113,7 +113,7 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 | 7 | 56/63 | Unknown (56 on OB_R, 63 on others) |
 | 2/3 | 1 | Padding? (2 on OB_R, 3 on others) |
 
-### TR block
+### TR (Treble Register) block
 
 | Item part length (bits) | Item part count | Field Name | Notes |
 | --- | --- | --- | --- |
@@ -157,7 +157,7 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 | 7| 244 | UNKNOWN | This definitely contains some extra data on FR-8x (MFX data?).
 
 
-### BR block
+### BR (Bass Register) block
 
 | Item part length (bits) | Item part count | Field Name | Notes |
 | --- | --- | --- | --- |
@@ -167,12 +167,12 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 |7 | 10 | VOICEx_TIMBRE_PC |
 |7 | 10 | VOICEx_ON_OFF | 10 values corresponding to reed feet - 1 if the reed is enabled or 0 if it is not. Not clear why there are 10 values when there are only 8 reed feet supported. Order of voices seems to be: bassoon, clarinet, left musette, right musette, piccolo, extra1, extra2, unknowns.
 |7 | 10 | VOICEx_VOLUME | Volume, excess 64 format
-| |1| KEYRANGE_16 | 0-3 
-| |1| KEYRANGE_8 | 0-3
-| |1| ACTIVE_BASS_STATE | 0-1
-| |1| NOTE_TX_FILTER | 0-1
-| |1| NOTE_ON_VELOCITY |
-| |1| MIDI_OCTAVE | Excess 4
+|7 |1| KEYRANGE_16 | 0-3 
+|7 |1| KEYRANGE_8 | 0-3
+|7 |1| ACTIVE_BASS_STATE | 0-1
+|7 |1| NOTE_TX_FILTER | 0-1
+|7 |1| NOTE_ON_VELOCITY |
+|7 |1| MIDI_OCTAVE | Excess 4
 |4+8 |3| DRUMKIT_NOTE_NUMB |
 |4+8 |3| DRUMKIT_NOTE_VOL |
 |4+8 |1| MIDI_CC0 |
@@ -185,6 +185,51 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 |4+8 |1| MIDI_BELLOW |
 |1 |1| EDITED |
 |1/5/7? |9| DUMMY |
+
+### BCR (Bass Chord Register?) block
+| Item part length (bits) | Item part count | Field Name | Notes |
+| --- | --- | --- | --- |
+|7 |13| REGISTER_NAME |
+|7 |10 | VOICE_TIMBRE_CC00 |
+|7 |10 | VOICE_TIMBRE_CC32 |
+|7 |10 | VOICE_TIMBRE_PC |
+|7 |10 | VOICE_ON_OFF
+|7 |10 | VOICE_VOLUME |
+|4+8 |3| DRUMKIT_NOTE_NUMB |
+|4+8 |3| DRUMKIT_NOTE_VOL |
+| |1| REVERB_SEND |
+| |1| CHORUS_SEND |
+| |1| DELAY_SEND |
+| |1| BELLOW_PITCH_DETUNE |
+| |1| GROWL_NS_ON_OFF |
+| |1| GROWL_NS_VOLUME |
+| |1| GROWL_NS_TMB_16_CC00 |
+| |1| GROWL_NS_TMB_16_CC32 |
+| |1| GROWL_NS_TMB_16_PC |
+| |1| GROWL_NS_TMB_84_CC00 |
+| |1| GROWL_NS_TMB_84_CC32 |
+| |1| GROWL_NS_TMB_84_PC |
+| |1| BTN_NS_ON_OFF |
+| |1| BTN_NS_VOLUME |
+| |1| BTN_NS_TMB_CC00 |
+| |1| BTN_NS_TMB_CC32 |
+| |1| BTN_NS_TMB_PC |
+| |1| NOTE_TX_FILTER | 0-1
+| |1| NOTE_ON_VELOCITY |
+| |1| MIDI_OCTAVE | Excess 4
+|4+8 |1| MIDI_CC00 |
+|4+8 |1| MIDI_CC32 |
+|4+8 |1| MIDI_PC |
+|2p |1| MIDI_VOLUME |
+|2p |1| MIDI_PANPOT |
+|2p |1| MIDI_REVERB |
+|2p |1| MIDI_CHORUS |
+|7 |1| MIDI_BELLOW |
+|1 |1| EDITED |
+|1 |1| MIDI_DRUM_TX |
+|5 |1| DUMMY_EDITED |
+|7 |?| DUMMY |
+
 
 
 ## MIDI instrument values
