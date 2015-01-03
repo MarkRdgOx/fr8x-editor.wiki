@@ -27,3 +27,48 @@ The blocks present in the file are:
 * ORCH1 - 28 records, new for FR-8x
 * ORCH2 - 28 records, new for FR-8x
 * SC2 - new for FR-8x, does not always appear (most probably on sets exported from 2.00 firmware)
+
+### SC (Set Common) block
+
+This is based on the FR7x set file format. The FR8x SC block is substantially longer so has some unknown fields, and some may have been moved.
+
+| Item part length (bits) | Item part count | Field Name | Notes |
+| --- | --- | --- | --- |
+| 7 | 4 | creator | 4 ASCII-coded chars, seems to be "FR-7" on default sets |
+| 7 | 4 | type | 4 ASCII-coded chars, seems to be "FR7X" (even on FR-8X sets!) |
+| 7 | 4 | ver | 4 ASCII-coded chars, 4-digit number expressed as a string |
+| 7 | 4 | num | 4 ASCII-coded chars, seems to be all spaces on given sets |
+| 7 | 8 | name | 8 ASCII-coded chars |
+| 7 | 1 | reverb-character | |
+| 7 | 1 | reverb-prelpf | |
+| 7 | 1 | reverb-time |
+| 7 | 1 | reverb-delay |
+| 7 | 1 | reverb-predelay |
+| 7 | 1 | reverb-level |
+| 7 | 1 | reverb-selected |
+| 7 | 1 | chorus-prelpf |
+| 7 | 1 | chorus-feedback |
+| 7 | 1 | chorus-delay |
+| 7 | 1 | chorus-rate |
+| 7 | 1 | chorus-depth |
+| 7 | 1 | chorus-sendrev |
+| 7 | 1 | chorus-senddelay |
+| 7 | 1 | chorus-level |
+| 7 | 1 | chorus-selected |
+| 7 | 1 | delay-prelpf |
+| 7 | 1 | delay-time-center |
+| 7 | 1 | delay-time-ratio-left |
+| 7 | 1 | delay-time-ratio-right |
+| 7 | 1 | delay-level-center |
+| 7 | 1 | delay-level-left |
+| 7 | 1 | delay-level-right |
+| 7 | 1 | delay-feedback |
+| 7 | 1 | delay-send-reverb |
+| 7 | 1 | delay-level |
+| 7 | 1 | delay-selected |
+| 7 | 1 | master-bar-recall |
+| 7 | 1 | index-icon |
+| 7 | 1 | bassoon | 0-1 ?
+| 7 | 1 | edited | 0-1 ?
+| 15 | 1 | dummy |
+| 7 | 89 | unknown | 
