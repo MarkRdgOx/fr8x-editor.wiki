@@ -1,4 +1,4 @@
-## User Program File (.UPG)
+## FR-8X User Program File (.UPG)
 
 The first three bytes of the file must be EF BB BF. 
 
