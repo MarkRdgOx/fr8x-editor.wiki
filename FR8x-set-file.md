@@ -1,4 +1,4 @@
-## FR8x set file format (.ST8)
+## FR8X set file format (.ST8)
 
 The first three bytes of the file must be EF BB BF. 
 
