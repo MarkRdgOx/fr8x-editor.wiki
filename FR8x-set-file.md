@@ -72,7 +72,75 @@ This is based on the FR7x set file format. The FR8x SC block is substantially lo
 | 7 | 1 | IDX_ICON |
 | 7 | 1 | BASSOON | 0-1 ?
 | 7 | 1 | EDITED | 0-1 ?
-| 7 | 89 | UNKNOWN | 
+| 7 | 1 | DUMMY-FR7X |  
+| 7 | 2 | CHIN_SWITCH_1 |  
+| 7 | 2 | CHIN_SWITCH_2 |  
+| 7 | 2 | CHIN_SWITCH_3 |
+| 7 | 1 | TRBL_KBD_ZONE_SPLIT |
+| 7 | 2 | TRBL_ACC_L_LIMIT |
+| 7 | 2 | TRBL_ACC_H_LIMIT |
+| 7 | 2 | TRBL_OR1_L_LIMIT |
+| 7 | 2 | TRBL_OR1_H_LIMIT |
+| 7 | 2 | TRBL_OR2_L_LIMIT |
+| 7 | 2 | TRBL_OR2_H_LIMIT |
+| 7 | 2 | TRBL_ORG_L_LIMIT |
+| 7 | 2 | TRBL_ORG_H_LIMIT |
+| 7 | 2 | TRBL_DRUM_L_LIMIT |
+| 7 | 2 | TRBL_DRUM_H_LIMIT |
+| 7 | 2 | TRBL_DRUM_SHIFT |
+| 7 | 1 | TRBL_DRUM_MODE |
+| 7 | 1 | DRUM_SET_SELECTED |
+| 7 | 1 | DRUM_SET_LEVEL |
+| 7 | 1 | DRUM_SET_PANPOT |
+| 7 | 1 | DRUM_SET_ASSIGNMENT |
+| 7 | 2 | DRUM_BASS_NOTE_ON_NUM1 |
+| 7 | 2 | DRUM_BASS_VOL_ON_NUM1 |
+| 7 | 2 | DRUM_BASS_NOTE_ON_NUM2 |
+| 7 | 2 | DRUM_BASS_VOL_ON_NUM2 |
+| 7 | 2 | DRUM_BASS_NOTE_ON_NUM3 |
+| 7 | 2 | DRUM_BASS_VOL_ON_NUM3 |
+| 7 | 2 | DRUM_BASS_NOTE_OFF_NUM1 |
+| 7 | 2 | DRUM_BASS_VOL_OFF_NUM1 |
+| 7 | 2 | DRUM_BASS_NOTE_OFF_NUM2 |
+| 7 | 2 | DRUM_BASS_VOL_OFF_NUM2 |
+| 7 | 2 | DRUM_BASS_NOTE_OFF_NUM3 |
+| 7 | 2 | DRUM_BASS_VOL_OFF_NUM3 |
+| 7 | 2 | DRUM_CHORD_NOTE_ON_NUM1 |
+| 7 | 2 | DRUM_CHORD_VOL_ON_NUM1 |
+| 7 | 2 | DRUM_CHORD_NOTE_ON_NUM2 |
+| 7 | 2 | DRUM_CHORD_VOL_ON_NUM2 |
+| 7 | 2 | DRUM_CHORD_NOTE_ON_NUM3 |
+| 7 | 2 | DRUM_CHORD_VOL_ON_NUM3 |
+| 7 | 2 | DRUM_CHORD_NOTE_OFF_NUM1 |
+| 7 | 2 | DRUM_CHORD_VOL_OFF_NUM1 |
+| 7 | 2 | DRUM_CHORD_NOTE_OFF_NUM2 |
+| 7 | 2 | DRUM_CHORD_VOL_OFF_NUM2 |
+| 7 | 2 | DRUM_CHORD_NOTE_OFF_NUM3 |
+| 7 | 2 | DRUM_CHORD_VOL_OFF_NUM3 |
+| 7 | 1 | DRUM_REVERB_SEND |
+| 7 | 1 | DRUM_CHORUS_SEND |
+| 7 | 1 | DRUM_DELAY_SEND |
+| 7 | 1 | DRUM_DYNAMIC_TOUCH |
+| 7 | 1 | DRUM_MIDI_TX_BASS |
+| 7 | 1 | DRUM_MIDI_TX_CHORD |
+| 7 | 1 | DRUM_MIDI_TX_TREBLE |
+| 7 | 2 | UP_KBD_MODE_LEFT |
+| 7 | 1 | UP_PART_SELECT_LEFT |
+| 7 | 2 | UP_KBD_MODE_RIGHT |
+| 7 | 1 | UP_PART_SELECT_RIGHT |
+| 7 | 2 | UP_TREBLE_REGISTER |
+| 7 | 2 | UP_ORCH1_REGISTER |
+| 7 | 2 | UP_ORCH2_REGISTER |
+| 7 | 2 | UP_VTW_REGSITER |
+| 7 | 2 | UP_BASS_REGISTER |
+| 7 | 2 | UP_ORCH_BASS_REGISTER |
+| 7 | 2 | UP_ORCH_CHORD_REGISTER |
+| 7 | 2 | UP_ORCH_FBASS_REGISTER |
+| 7 | 20 | USR_PRG_NAME |
+| 7 | 1 | DRUM_ON_OFF |
+| 7 | 1 | DRUM_TB_DYNAMIC_TOUCH |
+| 7 | 2 | UP_TREBLE_MODE |
+| 7 | 1 | DUMMY |
 
 ### O_R Block
 
@@ -154,7 +222,37 @@ Seem to have the same structure. Probably Bass, Orchestra Bass, and Free Bass re
 | 4+8 | 2 | MIDI_CHORUS |
 | 7| 1 | MIDI_BELLOW |
 | 7| 1 | EDITED |
-| 7| 244 | UNKNOWN | This definitely contains some extra data on FR-8x (MFX data?).
+| 7| 1 | REED_COMBINATION_TYPE |
+| 7| 7 | DUMMY |
+| 7| 1 | DUMMY_FR7X |
+| 7| 2 | RELEASE_TIME |
+| 7| 10 | VOICEx_OCTAVE |
+| 7| 128 | CUSTOM_MUS_VAL |
+| 7| 1 | MUSETTE_NUM |
+| 7| 2 | MUSETTE_PERC |
+| 7| 1 | MFX_MIN |
+| 7| 1 | MFX_MACRO |
+| 7| 1 | MFX_SW |
+| 7| 1 | MFX_TYPE |
+| 7| 1 | MFX_DRY_SEND |
+| 7| 1 | MFX_CHO_SEND |
+| 7| 1 | MFX_REV_SEND |
+| 7| 1 | MFX_DELY_SEND |
+| 7| 1 | MFX_CTRL1_SRC |
+| 7| 1 | MFX_CTRL1_SEND |
+| 7| 1 | MFX_CTRL2_SRC |
+| 7| 1 | MFX_CTRL2_SEND |
+| 7| 1 | MFX_CTRL3_SRC |
+| 7| 1 | MFX_CTRL3_SEND |
+| 7| 1 | MFX_CTRL4_SRC |
+| 7| 1 | MFX_CTRL4_SEND |
+| 7| 1 | MFX_SUB |
+| 7| 4 | MFX_CTRL_ASGNx |
+| 7| 32x4 | MFX_PRMx |
+| 7| 4 | MFX_DUMMY |
+| 7| 1 | BASE_PART_SELECT |
+| 7| 1 | TREBLE_PAR_SELECT |
+| 7| 1 | DUMMY |
 
 
 ### BR (Bass Register) block
